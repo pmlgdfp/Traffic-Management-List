@@ -6,6 +6,14 @@ Sequence of the arrivals, with time and holding.
 
 ![Traffic Management List](images/traffic-management-list.png)
 
+## Install and use, in short
+
+1. Download [`Traffic-Management-List-Setup.exe`](download/Traffic-Management-List-Setup.exe?raw=true), close EuroScope and open the installer. Choose the **Plugins** folder of the package of your vACC.
+2. Open EuroScope: **OTHER SET** > **Plug-ins...** > **Load** > **Traffic-Management-List.dll**. In the same window, move your displays to the list **Allowed to draw on types**.
+3. The window appears on the radar. Type `.LFRTML` and press <kbd>Enter</kbd> to close it or open it again.
+
+## Introduction
+
 ### What it is
 
 The **Traffic Management List** sorts the arrivals by the time they pass the reference point.
