@@ -2,13 +2,15 @@
 
 Sequência das chegadas, com hora e espera.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Traffic-Management-List-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Traffic-Management-List/releases/latest) · [Manual em PDF](manual/Traffic-Management-List-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Traffic-Management-List/total?label=downloads)
 
 ![Traffic Management List](images/traffic-management-list.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Traffic-Management-List-Quick.exe`](download/Traffic-Management-List-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Traffic-Management-List-Quick.exe`](https://github.com/pmlgdfp/Traffic-Management-List/releases/latest/download/Traffic-Management-List-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRTML` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -33,14 +35,14 @@ A **Traffic Management List** põe as chegadas pela hora a que passam no ponto d
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Traffic-Management-List/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Traffic-Management-List-Quick.exe`](download/Traffic-Management-List-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Traffic-Management-List-Setup.exe`](download/Traffic-Management-List-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Traffic-Management-List.zip`](download/Traffic-Management-List.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Traffic-Management-List.dll`](download/Traffic-Management-List.dll?raw=true) | Só o plugin. |
+| [`Traffic-Management-List-Quick.exe`](https://github.com/pmlgdfp/Traffic-Management-List/releases/latest/download/Traffic-Management-List-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Traffic-Management-List-Setup.exe`](https://github.com/pmlgdfp/Traffic-Management-List/releases/latest/download/Traffic-Management-List-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Traffic-Management-List.zip`](https://github.com/pmlgdfp/Traffic-Management-List/releases/latest/download/Traffic-Management-List.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Traffic-Management-List.dll`](https://github.com/pmlgdfp/Traffic-Management-List/releases/latest/download/Traffic-Management-List.dll) | Só o plugin. |
 
 ### Rápido
 
